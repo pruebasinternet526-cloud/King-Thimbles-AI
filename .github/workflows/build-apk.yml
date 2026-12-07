@@ -31,6 +31,7 @@ jobs:
         run: |
           unzip -o King_Thimbles_AI_Android_v0_2.zip -d .
           test -d KingThimblesAI_v02
+          test -f KingThimblesAI_v02/app/src/main/java/com/kingthimbles/ai/MainActivity.kt
 
       - name: Compilar APK
         working-directory: KingThimblesAI_v02
@@ -39,5 +40,5 @@ jobs:
       - name: Guardar APK
         uses: actions/upload-artifact@v4
         with:
-          name: King-Thimbles-AI-v0.2
+          name: King-Thimbles-AI-v0.2-CORREGIDO
           path: KingThimblesAI_v02/app/build/outputs/apk/debug/app-debug.apk
